@@ -1,6 +1,6 @@
 # Trustworthy AI Lending Review
 
-**Live demo: [LINK EINFÜGEN](https://share.streamlit.io)** · no installation needed, opens in the browser
+**Live demo: https://trustworthy-lending-review.streamlit.app/** · no installation needed, opens in the browser
 
 A small governance prototype: how can a bank turn legal requirements for an AI credit check into
 controls, evidence and a launch decision?
