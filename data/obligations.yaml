@@ -1,0 +1,25 @@
+# applies_if: provider | deployer (only if high-risk), third_party, third_party_critical,
+#             personal_data, consumer_credit, art22, dpia
+- {role: Anbieter, title: Risikomanagementsystem, source: Art. 9 AI Act, applies_if: [provider]}
+- {role: Anbieter, title: Daten und Daten-Governance, source: Art. 10 AI Act, applies_if: [provider]}
+- {role: Anbieter, title: Technische Dokumentation und Protokollierung, source: Art. 11 und 12 AI Act, applies_if: [provider]}
+- {role: Anbieter, title: Betriebsanleitung und Informationen für Betreiber, source: Art. 13 AI Act, applies_if: [provider]}
+- {role: Anbieter, title: "Konzeption für menschliche Aufsicht, Genauigkeit und Robustheit", source: Art. 14 und 15 AI Act, applies_if: [provider]}
+- {role: Anbieter, title: Qualitätsmanagementsystem, source: Art. 17 AI Act, applies_if: [provider]}
+- {role: Anbieter, title: "Konformitätsbewertung, EU-Konformitätserklärung und CE-Kennzeichnung", source: "Art. 43, 47 und 48 AI Act", applies_if: [provider]}
+- {role: Anbieter, title: Registrierung in der EU-Datenbank, source: Art. 49 Abs. 1 AI Act, applies_if: [provider]}
+- {role: Anbieter, title: Beobachtung nach dem Inverkehrbringen, source: Art. 72 AI Act, applies_if: [provider]}
+- {role: Betreiber, title: Nutzung gemäß Betriebsanleitung, source: Art. 26 Abs. 1 AI Act, applies_if: [deployer]}
+- {role: Betreiber, title: Kompetente und befugte menschliche Aufsicht, source: Art. 26 Abs. 2 AI Act, applies_if: [deployer]}
+- {role: Betreiber, title: "Relevante und repräsentative Eingabedaten, soweit die Bank sie kontrolliert", source: Art. 26 Abs. 4 AI Act, applies_if: [deployer]}
+- {role: Betreiber, title: "Überwachung des Betriebs und Aufbewahrung der Protokolle (Sonderregeln für Finanzinstitute)", source: Art. 26 Abs. 5 und 6 AI Act, applies_if: [deployer]}
+- {role: Betreiber, title: Information der betroffenen Personen über den KI-Einsatz, source: Art. 26 Abs. 11 AI Act, applies_if: [deployer]}
+- {role: Betreiber, title: Grundrechte-Folgenabschätzung und Meldung an die Marktüberwachungsbehörde, source: Art. 27 AI Act, applies_if: [deployer]}
+- {role: Betreiber, title: Erläuterung der einzelnen Entscheidung auf Verlangen, source: Art. 86 AI Act, applies_if: [deployer]}
+- {role: Verantwortlicher, title: "Datenschutz-Folgenabschätzung, weil Profiling oder automatisierte Entscheidung ein hohes Risiko nahelegen", source: "Art. 35 Abs. 1 und 3 lit. a DSGVO; § 2 Abs. 2 Z 1 DSFA-V", applies_if: [dpia]}
+- {role: Verantwortlicher, title: Schutzmaßnahmen bei automatisierten Entscheidungen und Auskunft über die involvierte Logik, source: "Art. 22 Abs. 3 und Art. 15 Abs. 1 lit. h DSGVO; EuGH C-203/22", applies_if: [art22]}
+- {role: Kreditgeber, title: "Recht auf menschliches Eingreifen, Erläuterung, eigene Stellungnahme und Überprüfung; Information über diese Rechte", source: § 17 Abs. 5 VKrG 2026, applies_if: [consumer_credit]}
+- {role: Kreditgeber, title: "Bei Ablehnung unverzüglich informieren, gegebenenfalls an Schuldnerberatung verweisen und auf automatisierte Verarbeitung, Prüfung durch eine Person und Anfechtung hinweisen", source: § 17 Abs. 8 VKrG 2026, applies_if: [consumer_credit]}
+- {role: Finanzunternehmen, title: "IKT-Drittparteienrisiko steuern und Informationsregister führen", source: "Art. 28 Abs. 1 bis 3 DORA", applies_if: [third_party]}
+- {role: Finanzunternehmen, title: "Vertragliche Mindestinhalte", source: "Art. 30 Abs. 1 und 2 DORA", applies_if: [third_party]}
+- {role: Finanzunternehmen, title: "Zusätzlich bei kritischen oder wichtigen Funktionen: Behörde über die geplante Vereinbarung unterrichten, Zugangs-, Inspektions- und Auditrechte, getestete Ausstiegsstrategie", source: "Art. 28 Abs. 3 UAbs. 5 und Abs. 8, Art. 30 Abs. 3 lit. e und f DORA", applies_if: [third_party_critical]}

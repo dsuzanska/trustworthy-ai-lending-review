@@ -1,0 +1,25 @@
+# Fictional starting position. All facts are invented.
+bank: Regionalbank Musterland (fiktiv)
+purpose: Vorprüfung der Kreditwürdigkeit von Privatkund:innen bei Konsumkrediten
+critical_function: >-
+  Nahezu alle Anträge auf Konsumkredite laufen über das System, und eine manuelle Prüfung kann
+  nur einen kleinen Teil davon ersetzen. Ein längerer Ausfall würde die Fortführung des
+  Kreditgeschäfts erheblich beeinträchtigen. Fehlerhafte Scores könnten zudem die gesetzlich
+  vorgeschriebene Kreditwürdigkeitsprüfung gefährden. Beides erfüllt Art. 3 Nr. 22 DORA.
+  Annahme des fiktiven Szenarios.
+controls:
+  GOV-1: {status: teilweise, owner: Compliance, due: 2027-06-30, next_step: Rollen Anbieter/Betreiber mit dem Vendor klären und schriftlich festlegen}
+  GOV-2: {status: teilweise, owner: HR, due: 2027-09-30, next_step: Schulung auf die Kreditsachbearbeitung zuschneiden}
+  RISK-1: {status: fehlt, owner: Risikomanagement, due: 2027-09-30, next_step: "Grundrechte-Folgenabschätzung durchführen, Datenschutz-Folgenabschätzung einbeziehen"}
+  RISK-2: {status: vorhanden, owner: Datenschutz, due: 2027-03-31, next_step: Bei Änderungen am System aktualisieren}
+  RISK-3: {status: fehlt, owner: IT, due: 2027-10-31, next_step: Technische Dokumentation und Konformitätsbewertung aufsetzen}
+  DATA-1: {status: teilweise, owner: Data Office, due: 2027-07-31, next_step: Fehlende Angaben zur Datenherkunft ergänzen}
+  DATA-2: {status: teilweise, owner: Data Office, due: 2027-08-31, next_step: Proxy-Merkmale testen und Ergebnis bewerten lassen}
+  TRAN-1: {status: vorhanden, owner: Produktmanagement, due: 2027-10-31, next_step: Text vor dem Start rechtlich bestätigen lassen}
+  TRAN-2: {status: teilweise, owner: Kreditabteilung, due: 2027-10-31, next_step: Verständliche Erläuterungen für häufige Ablehnungsgründe erstellen}
+  HUM-1: {status: fehlt, owner: Kreditabteilung, due: 2027-08-31, next_step: Befugnis zur Abweichung in der Kompetenzordnung verankern}
+  ROB-1: {status: teilweise, owner: IT, due: 2027-11-30, next_step: Schwellenwerte und Eskalationsweg festlegen}
+  TPR-1: {status: fehlt, owner: Einkauf, due: 2027-07-31, next_step: Zugangs- und Auditrechte nachverhandeln}
+  TPR-2: {status: teilweise, owner: Auslagerungsmanagement, due: 2027-09-30, next_step: Vertrag im Informationsregister erfassen}
+  TPR-3: {status: vorhanden, owner: Einkauf, due: 2027-07-31, next_step: Bei Vertragsänderungen erneut prüfen}
+  TPR-4: {status: teilweise, owner: Auslagerungsmanagement, due: 2027-09-30, next_step: Ausstiegsplan ergänzen und testen}

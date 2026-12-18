@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#1F3A5F"              # dunkles Bankblau statt Streamlit-Rot/Grün
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F9"  # Hintergrund von Eingabefeldern und Karten
+textColor = "#1B2430"
+font = "sans-serif"
+baseRadius = "0.5rem"
+
+[client]
+toolbarMode = "minimal"   # blendet "Deploy" und Entwicklermenü aus
+
+[browser]
+gatherUsageStats = false

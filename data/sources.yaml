@@ -1,0 +1,9 @@
+status_date: 2026-12-16
+items:
+  - {name: "Verordnung (EU) 2024/1689 (AI Act)", use: "Einordnung, Rollen, Pflichten", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"}
+  - {name: "Verordnung (EU) 2026/1744 (Digital Omnibus on AI)", use: "Stichtag 2. Dezember 2027, KI-Kompetenz, Art. 27 Abs. 4 und 5", url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"}
+  - {name: "Verordnung (EU) 2016/679 (DSGVO)", use: "Automatisierte Entscheidungen, Auskunft, Folgenabschätzung", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"}
+  - {name: "Verordnung (EU) 2022/2554 (DORA)", use: "IKT-Drittparteienrisiko", url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"}
+  - {name: "VKrG 2026, BGBl. I Nr. 36/2026 (Österreich)", use: "Kreditwürdigkeitsprüfung, nur § 17", url: "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_36/BGBLA_2026_I_36.pdf"}
+  - {name: "EuGH C-634/21 (SCHUFA Holding), 7. Dezember 2023", use: "Score als automatisierte Entscheidung", url: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0634"}
+  - {name: "EuGH C-203/22 (Dun & Bradstreet Austria), 27. Februar 2025", use: "Verständliche Auskunft über die involvierte Logik", url: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62022CJ0203"}

@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+app_old.py
+_backup/

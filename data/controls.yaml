@@ -1,0 +1,125 @@
+# basis: intern -> internal control of the bank, not itself a statutory duty
+# gate: true  -> must be fully evidenced before the system goes live
+# priority    -> order of conditions with the same status (1 = first)
+- id: GOV-1
+  area: Governance und Rollen
+  question: Sind Systemverantwortung und die Rollen Anbieter/Betreiber schriftlich festgelegt?
+  evidence: Rollenmatrix, Eintrag im KI-Register
+  sources: Art. 3 Nr. 3 und 4, Art. 25 AI Act
+  applies_if: [provider, deployer]
+  basis: intern
+  gate: true
+  priority: 4
+- id: GOV-2
+  area: Governance und Rollen
+  question: Hat die Bank Maßnahmen ergriffen, um die KI-Kompetenz der Beschäftigten zu fördern, die mit dem System arbeiten, abgestimmt auf ihr Vorwissen und auf die betroffenen Kund:innen?
+  evidence: Schulungskonzept, Teilnahmenachweise
+  sources: Art. 4 AI Act i. d. F. der VO (EU) 2026/1744
+  applies_if: [always]
+  gate: false
+  priority: 9
+- id: RISK-1
+  area: Risikomanagement
+  question: Liegt eine Grundrechte-Folgenabschätzung vor und ist die Meldung an die Behörde vorbereitet?
+  evidence: Freigegebene Folgenabschätzung, ausgefüllter Fragebogen
+  sources: Art. 27 AI Act
+  applies_if: [deployer]
+  gate: true
+  priority: 1
+- id: RISK-2
+  area: Risikomanagement
+  question: Wurde eine Datenschutz-Folgenabschätzung durchgeführt und freigegeben?
+  evidence: Datenschutz-Folgenabschätzung mit Stellungnahme der/des Datenschutzbeauftragten
+  sources: Art. 35 Abs. 1 und 3 lit. a DSGVO; Art. 26 Abs. 9 AI Act
+  applies_if: [dpia]
+  gate: true
+  priority: 5
+- id: RISK-3
+  area: Risikomanagement
+  question: Sind technische Dokumentation und Konformitätsbewertung durch die Bank als Anbieter vorbereitet?
+  evidence: Technische Dokumentation, EU-Konformitätserklärung, Registrierungsnachweis
+  sources: Art. 11, 43, 47 und 49 AI Act
+  applies_if: [provider]
+  gate: true
+  priority: 2
+- id: DATA-1
+  area: Daten und Fairness
+  question: Sind Herkunft, Qualität und Repräsentativität der Daten belegt und sind besondere Datenkategorien und Daten aus sozialen Netzwerken ausgeschlossen?
+  evidence: Datenblatt, Datenqualitätsbericht, Liste der Eingangsmerkmale
+  sources: Art. 10 und Art. 26 Abs. 4 AI Act; § 17 Abs. 2 VKrG 2026
+  applies_if: [provider, deployer]
+  gate: true
+  priority: 6
+- id: DATA-2
+  area: Daten und Fairness
+  question: Wurden Unterschiede in den Ergebnissen zwischen Gruppen und mögliche Proxy-Merkmale getestet?
+  evidence: Fairness-Testbericht mit Kennzahlen und begründeter Bewertung
+  sources: "Interne Kontrolle der Bank; Bezug: Art. 10 Abs. 2 lit. f und g (Anbieter), Art. 27 Abs. 1 lit. d AI Act"
+  applies_if: [provider, deployer]
+  basis: intern
+  gate: true
+  priority: 7
+- id: TRAN-1
+  area: Transparenz und Erklärbarkeit
+  question: Werden Kund:innen vor der Entscheidung über den Einsatz des Systems und ihre Rechte informiert?
+  evidence: Informationstext im Antragsprozess, Datenschutzerklärung
+  sources: Art. 26 Abs. 11 AI Act; § 17 Abs. 5 VKrG 2026
+  applies_if: [deployer, consumer_credit]
+  gate: true
+  priority: 8
+- id: TRAN-2
+  area: Transparenz und Erklärbarkeit
+  question: Kann die Bank eine einzelne Ablehnung verständlich erklären?
+  evidence: Vorlage für Ablehnungsschreiben mit den Hinweisen nach § 17 Abs. 8 VKrG 2026, Beispiel-Erläuterungen, Prozessbeschreibung
+  sources: Art. 86 AI Act; Art. 15 Abs. 1 lit. h DSGVO; EuGH C-203/22; § 17 Abs. 5 und 8 VKrG 2026
+  applies_if: [deployer, consumer_credit]
+  gate: true
+  priority: 8
+- id: HUM-1
+  area: Menschliche Aufsicht
+  question: Haben Prüfer:innen Kompetenz, Zeit und die dokumentierte Befugnis, vom Modellergebnis abzuweichen?
+  evidence: Kompetenzordnung, Arbeitsanweisung, Auswertung der Abweichungen
+  sources: Art. 14 und Art. 26 Abs. 2 AI Act; Art. 22 Abs. 3 DSGVO; § 17 Abs. 5 VKrG 2026
+  applies_if: [deployer, consumer_credit]
+  gate: true
+  priority: 2
+- id: ROB-1
+  area: Robustheit, Monitoring und Drittparteien
+  question: Sind Genauigkeit, Stabilität und Drift mit Schwellenwerten und Eskalationsweg überwacht?
+  evidence: Validierungsbericht, Monitoring-Konzept, Protokolle
+  sources: Art. 15 und Art. 26 Abs. 5 und 6 AI Act
+  applies_if: [provider, deployer]
+  gate: false
+  priority: 9
+- id: TPR-1
+  area: Robustheit, Monitoring und Drittparteien
+  question: Hat die Bank uneingeschränkte Zugangs-, Inspektions- und Auditrechte gegenüber dem Vendor?
+  evidence: Unterzeichneter Vertrag mit Auditklausel, Prüfplan
+  sources: Art. 30 Abs. 3 lit. e DORA
+  applies_if: [third_party_critical]
+  gate: true
+  priority: 3
+- id: TPR-2
+  area: Robustheit, Monitoring und Drittparteien
+  question: Ist der Vertrag im Informationsregister erfasst und als kritisch oder wichtig gekennzeichnet oder nicht? Wurde bei einer kritischen oder wichtigen Funktion die zuständige Behörde zeitnah über die geplante Vereinbarung unterrichtet?
+  evidence: Eintrag im Informationsregister mit Einstufung, Mitteilung an die zuständige Behörde
+  sources: Art. 28 Abs. 3 DORA
+  applies_if: [third_party]
+  gate: false
+  priority: 9
+- id: TPR-3
+  area: Robustheit, Monitoring und Drittparteien
+  question: Enthält der Vertrag die Mindestinhalte, etwa Leistungsbeschreibung, Standorte der Datenverarbeitung, Datenzugang bei Beendigung und Kündigungsrechte?
+  evidence: Unterzeichneter Vertrag, Checkliste der Mindestinhalte
+  sources: Art. 30 Abs. 1 und 2 DORA
+  applies_if: [third_party]
+  gate: true
+  priority: 5
+- id: TPR-4
+  area: Robustheit, Monitoring und Drittparteien
+  question: Gibt es eine dokumentierte, ausreichend getestete und regelmäßig überprüfte Ausstiegsstrategie mit alternativer Lösung, Übergangsplan und Notfallmaßnahmen?
+  evidence: Ausstiegsplan mit Testbericht, Übergangsplan, Vertragsklausel zum Übergangszeitraum
+  sources: Art. 28 Abs. 8 und Art. 30 Abs. 3 lit. f DORA
+  applies_if: [third_party_critical]
+  gate: true
+  priority: 6
