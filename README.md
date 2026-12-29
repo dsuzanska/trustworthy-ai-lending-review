@@ -102,6 +102,14 @@ Consumer Credit Act 2026 (VKrG 2026). Not covered, among others: capital require
 guidance on model risk, mortgage credit and equal treatment law. Sources are listed in
 `data/sources.yaml`.
 
+## AI-Assisted Development
+
+AI tools (ChatGPT) were used as development aids during the project, particularly for exploring implementation approaches, drafting selected code components, debugging and improving technical documentation.
+
+The project author defined the project scope and requirements, evaluated implementation alternatives, adapted and integrated suggested code, and reviewed the regulatory logic against relevant legal sources.
+
+AI-generated suggestions were reviewed, tested and validated before being incorporated into the final implementation.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
